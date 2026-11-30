@@ -26,11 +26,6 @@ Building modern web applications with a focus on clean code, maintainable archit
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-
 **Databases**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -54,10 +49,8 @@ I'm **Osama Abu Motlaq**, a Computer Science student focused on software enginee
 I work primarily with JavaScript, TypeScript, React, and Next.js. I'm currently expanding my knowledge of backend development, databases, and Go.
 
 ### Currently Learning
-
-- Go
-- Node.js and Express.js
-- PostgreSQL and database design
+- Java & spring boot
+-- PostgreSQL and database design
 - Software architecture and engineering principles
 
 ---
