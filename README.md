@@ -49,7 +49,7 @@ I'm **Osama Abu Motlaq**, a Computer Science student focused on software enginee
 I work primarily with JavaScript, TypeScript, React, and Next.js. I'm currently expanding my knowledge of backend development, databases, and Go.
 
 ### Currently Learning
-- Java & spring boot
+--Node.js - express.js
 -- PostgreSQL and database design
 - Software architecture and engineering principles
 
