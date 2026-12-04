@@ -84,6 +84,6 @@ I work primarily with JavaScript, TypeScript, React, and Next.js. I'm currently 
 
 <img src="https://go.dev/blog/gopher/gopher.png" width="100" alt="Go Gopher" />
 
-<sub>Go Gopher artwork by <a href="https://go.dev/blog/gopher">Renee French</a> · CC BY 4.0</sub>
+<sub>Osama Abu Motlaq <a href="https://osamaabumotlaq/en/blogr">Osama Abu Motlaq blog's</a></sub>
 
 </div>
