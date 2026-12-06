@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # Osama Abu Motlaq
 
@@ -15,16 +15,18 @@ Building modern web applications with a focus on clean code, maintainable archit
 ---
 
 ### Languages
-https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/typescript.png
-https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png
+
+![TypeScript](https://shields.io)
+![JavaScript](https://shields.io)
+
 ### Technologies
 
 **Frontend**
 
-![React]https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png
+![React](https://shields.io)
 ![Next.js]
 
-**Backend & Databases**
+**Databases**
 https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
