@@ -1,40 +1,56 @@
-<div align="center">
+<img 
+    style="
+        width: 256px;
+        height: 100%;
+        margin-bottom: 32px;
+    "
+    src="./assets/logo.svg" 
+    alt="Osama Abu Motlaq Software Developer"
+/>
 
-# Osama Abu Motlaq
+## Hi, my name is Osama 👋🏻
 
-**Software Developer · Web-Focused**
+I turn ideas into advanced, practical web applications. As a Software Engineer passionate about the JavaScript ecosystem, I dedicate my expertise to building fast, reliable, and scalable software—paying close attention to every detail to deliver an unforgettable user experience.
 
-Building modern web applications with a focus on clean code, maintainable architecture, and continuous learning.
-
+[![Email address](/assets/email.svg)](mailto:oabumotlaq@gmail.com)
+[![Linkedin profile](/assets/linkedin.svg)](https://www.linkedin.com/in/osamaabumotlaq/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://osamaabumotlaq.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/osamaabumotlaq)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oabumotlaq@gmail.com)
 
-</div>
+## Stack I'm bullish about
 
----
+- Frontend:
 
-### Languages
+  ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+  ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+  ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
+  ![Zustand](https://img.shields.io/badge/Zustand-%23ccc?style=for-the-badge)
+  ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+  ![Motion](https://img.shields.io/badge/Motion-%23fef62a?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCA5Ij4KICA8cGF0aCBkPSJNIDkuMDYyIDAgTCA0LjMyIDguOTkyIEwgMCA4Ljk5MiBMIDMuNzAzIDEuOTcxIEMgNC4yNzcgMC44ODIgNS43MDkgMCA2LjkwMiAwIFogTSAxOS42NTYgMi4yNDggQyAxOS42NTYgMS4wMDYgMjAuNjIzIDAgMjEuODE2IDAgQyAyMy4wMDkgMCAyMy45NzYgMS4wMDYgMjMuOTc2IDIuMjQ4IEMgMjMuOTc2IDMuNDkgMjMuMDA5IDQuNDk2IDIxLjgxNiA0LjQ5NiBDIDIwLjYyMyA0LjQ5NiAxOS42NTYgMy40OSAxOS42NTYgMi4yNDggWiBNIDkuODcyIDAgTCAxNC4xOTIgMCBMIDkuNDUgOC45OTIgTCA1LjEzIDguOTkyIFogTSAxNC45NzQgMCBMIDE5LjI5NCAwIEwgMTUuNTkyIDcuMDIxIEMgMTUuMDE4IDguMTEgMTMuNTg1IDguOTkyIDEyLjM5MiA4Ljk5MiBMIDEwLjIzMiA4Ljk5MiBaIiBmaWxsPSJyZ2IoMCwgMCwgMCkiIC8%2BCjwvc3ZnPg%3D%3D)
+  ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white)
+  ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+- Backend:
 
-### Technologies
+  ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+  ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+  ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+  ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+  ![tRPC](https://img.shields.io/badge/tRPC-%232596BE.svg?style=for-the-badge&logo=tRPC&logoColor=white)
+  ![Zod](https://img.shields.io/badge/zod-%233068b7.svg?style=for-the-badge&logo=zod&logoColor=white)
 
-**Frontend**
+- Infrastructure:
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+  ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
+  ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+  ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
 
-**Backend**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
-**Databases**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+
+
+
 ### Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -46,18 +62,7 @@ Building modern web applications with a focus on clean code, maintainable archit
 
 ---
 
-### About
 
-I'm **Osama Abu Motlaq**, a Computer Science student focused on software engineering and web development.
-
-I work primarily with JavaScript, TypeScript, React, and Next.js. I'm currently expanding my knowledge of backend development, databases, and Go.
-
-### Currently Learning
---Node.js - express.js
--- PostgreSQL and database design
-- Software architecture and engineering principles
-
----
 
 ### GitHub Stats
 
