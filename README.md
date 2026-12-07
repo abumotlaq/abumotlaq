@@ -1,19 +1,9 @@
-<img 
-    style="
-        width: 256px;
-        height: 100%;
-        margin-bottom: 32px;
-    "
-    src="./assets/logo.svg" 
-    alt="Osama Abu Motlaq Software Developer"
-/>
+
 
 ## Hi, my name is Osama 👋🏻
 
 I turn ideas into advanced, practical web applications. As a Software Engineer passionate about the JavaScript ecosystem, I dedicate my expertise to building fast, reliable, and scalable software—paying close attention to every detail to deliver an unforgettable user experience.
 
-[![Email address](/assets/email.svg)](mailto:oabumotlaq@gmail.com)
-[![Linkedin profile](/assets/linkedin.svg)](https://www.linkedin.com/in/osamaabumotlaq/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://osamaabumotlaq.vercel.app/)
 
 ## Stack I'm bullish about
