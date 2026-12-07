@@ -1,5 +1,3 @@
-
-
 ## Hi, my name is Osama 👋🏻
 
 I turn ideas into advanced, practical web applications. As a Software Engineer passionate about the JavaScript ecosystem, I dedicate my expertise to building fast, reliable, and scalable software—paying close attention to every detail to deliver an unforgettable user experience.
@@ -8,18 +6,18 @@ I turn ideas into advanced, practical web applications. As a Software Engineer p
 
 ## Stack I'm bullish about
 
-- Frontend:
+- **Frontend:**
 
   ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
   ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
   ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-  ![Zustand](https://img.shields.io/badge/Zustand-%23ccc?style=for-the-badge)
+  ![Zustand](https://shields.io)
   ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
   ![Motion](https://img.shields.io/badge/Motion-%23fef62a?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCA5Ij4KICA8cGF0aCBkPSJNIDkuMDYyIDAgTCA0LjMyIDguOTkyIEwgMCA4Ljk5MiBMIDMuNzAzIDEuOTcxIEMgNC4yNzcgMC44ODIgNS43MDkgMCA2LjkwMiAwIFogTSAxOS42NTYgMi4yNDggQyAxOS42NTYgMS4wMDYgMjAuNjIzIDAgMjEuODE2IDAgQyAyMy4wMDkgMCAyMy45NzYgMS4wMDYgMjMuOTc2IDIuMjQ4IEMgMjMuOTc2IDMuNDkgMjMuMDA5IDQuNDk2IDIxLjgxNiA0LjQ5NiBDIDIwLjYyMyA0LjQ5NiAxOS42NTYgMy40OSAxOS42NTYgMi4yNDggWiBNIDkuODcyIDAgTCAxNC4xOTIgMCBMIDkuNDUgOC45OTIgTCA1LjEzIDguOTkyIFogTSAxNC45NzQgMCBMIDE5LjI5NCAwIEwgMTUuNTkyIDcuMDIxIEMgMTUuMDE4IDguMTEgMTMuNTg1IDguOTkyIDEyLjM5MiA4Ljk5MiBMIDEwLjIzMiA4Ljk5MiBaIiBmaWxsPSJyZ2IoMCwgMCwgMCkiIC8%2BCjwvc3ZnPg%3D%3D)
   ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white)
   ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white)
 
-- Backend:
+- **Backend:**
 
   ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
   ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
@@ -28,20 +26,13 @@ I turn ideas into advanced, practical web applications. As a Software Engineer p
   ![tRPC](https://img.shields.io/badge/tRPC-%232596BE.svg?style=for-the-badge&logo=tRPC&logoColor=white)
   ![Zod](https://img.shields.io/badge/zod-%233068b7.svg?style=for-the-badge&logo=zod&logoColor=white)
 
-- Infrastructure:
+- **Infrastructure:**
 
   ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
   ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
   ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
 
-
-
-
-
-
-
-
-### Tools
+## Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -52,9 +43,7 @@ I turn ideas into advanced, practical web applications. As a Software Engineer p
 
 ---
 
-
-
-### GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -70,7 +59,7 @@ I turn ideas into advanced, practical web applications. As a Software Engineer p
 
 ---
 
-### Connect
+## Connect
 
 <div align="center">
 
@@ -81,8 +70,6 @@ I turn ideas into advanced, practical web applications. As a Software Engineer p
 
 <br />
 
-<img src="https://go.dev/blog/gopher/gopher.png" width="100" alt="Go Gopher" />
-
-<sub>Blogs <a href="https://osamaabumotlaq.vercel.app/en/blog">Osama Abu Motlaq blog's</a></sub>
+<sub>Read my articles on <a href="https://osamaabumotlaq.vercel.app/en/blog">Osama Abu Motlaq's Blog</a></sub>
 
 </div>
