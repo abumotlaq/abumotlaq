@@ -6,6 +6,7 @@ I turn ideas into advanced, practical web applications. As a Software Engineer p
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://osamaabumotlaq.vercel.app/)
 
+https://raw.githubusercontent.com/kpyszkowski/kpyszkowski/4db5f46f98564124eb821bd013abec2932156830/assets/email.svg
 ## Stack I'm bullish about
 
 - Frontend:
