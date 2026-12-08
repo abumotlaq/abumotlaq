@@ -3,13 +3,9 @@
 I turn ideas into advanced, practical web applications. As a Software Engineer passionate about the JavaScript ecosystem, I dedicate my expertise to building fast, reliable, and scalable software—paying close attention to every detail to deliver an unforgettable user experience.
 
 <p align="left">
-  <a href="https://linkedin.com/in/osamaabumotlaq" target="_blank">
-    <img width="28" height="28" alt="LinkedIn" src="https://github.com/user-attachments/assets/68faf92a-9161-4ebf-a690-bb8c02f5ced1" />
-  </a>
+  <a href="https://linkedin.com/in/osamaabumotlaq" target="_blank"><img width="28" height="28" alt="LinkedIn" src="https://github.com/user-attachments/assets/68faf92a-9161-4ebf-a690-bb8c02f5ced1" /></a>
   &nbsp;&nbsp;
-  <a href="mailto:oabumotlaq@gmail.com" target="_blank">
-    <img width="28" height="28" alt="Email" src="https://github.com/user-attachments/assets/a02fb7c6-da89-4e22-ba18-af6cafb41400" />
-  </a>
+  <a href="mailto:oabumotlaq@gmail.com" target="_blank"><img width="28" height="28" alt="Email" src="https://github.com/user-attachments/assets/a02fb7c6-da89-4e22-ba18-af6cafb41400" /></a>
 </p>
 
 ---
@@ -42,7 +38,7 @@ I turn ideas into advanced, practical web applications. As a Software Engineer p
   ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
   ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
 
-### Tools
+- **Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -68,21 +64,19 @@ I turn ideas into advanced, practical web applications. As a Software Engineer p
 
 ---
 
-### Connect
+## Contact
 
 <div align="center">
 
-[![Portfolio](https://shields.io)](https://osamaabumotlaq.vercel.app/)
-[![LinkedIn](https://shields.io)](https://linkedin.com/in/osamaabumotlaq)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abumotlaq)
-[![X](https://shields.io)](https://x.com/osamaabumotlaq)
-
-<br /><br />
-
-<img src="https://go.dev/blog/gopher/gopher.png" width="100" alt="Go Gopher" />
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://osamaabumotlaq.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/osamaabumotlaq)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/abumotlaq)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/osamaabumotlaq)
 
 <br />
 
-<sub>Blogs: <a href="https://osamaabumotlaq.vercel.app/en/blog">Osama Abu Motlaq's Blog</a></sub>
+<img src="https://go.dev/blog/gopher/gopher.png" width="100" alt="Go Gopher" />
+
+<sub>Blogs <a href="https://osamaabumotlaq.vercel.app/en/blog">Osama Abu Motlaq's Blog</a></sub>
 
 </div>
