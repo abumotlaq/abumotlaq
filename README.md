@@ -4,8 +4,15 @@
 
 I turn ideas into advanced, practical web applications. As a Software Engineer passionate about the JavaScript ecosystem, I dedicate my expertise to building fast, reliable, and scalable software—paying close attention to every detail to deliver an unforgettable user experience.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://osamaabumotlaq.vercel.app/)
+
+
+<img width="24" height="24" alt="linkedin1" src="https://github.com/user-attachments/assets/68faf92a-9161-4ebf-a690-bb8c02f5ced1" /><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><style>:root{color:hsla(0,0%,4%)}@media (prefers-color-scheme:dark){:root{color:hsla(0,0%,96%)}}</style><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><style>:root{color:hsla(0,0%,4%)}@media (prefers-color-scheme:dark){:root{color:hsla(0,0%,96%)}}</style><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-3.92 7.94"/></svg>
+
+<img width="24" height="24" alt="email1" src="https://github.com/user-attachments/assets/a02fb7c6-da89-4e22-ba18-af6cafb41400" />
+
+
 ## Stack I'm bullish about
 
 - Frontend:
