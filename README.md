@@ -5,8 +5,7 @@
 I turn ideas into advanced, practical web applications. As a Software Engineer passionate about the JavaScript ecosystem, I dedicate my expertise to building fast, reliable, and scalable software—paying close attention to every detail to deliver an unforgettable user experience.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://osamaabumotlaq.vercel.app/)
-
-https://raw.githubusercontent.com/kpyszkowski/kpyszkowski/4db5f46f98564124eb821bd013abec2932156830/assets/email.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><style>:root{color:hsla(0,0%,4%)}@media (prefers-color-scheme:dark){:root{color:hsla(0,0%,96%)}}</style><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-3.92 7.94"/></svg>
 ## Stack I'm bullish about
 
 - Frontend:
