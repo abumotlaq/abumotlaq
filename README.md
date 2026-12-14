@@ -2,22 +2,24 @@
 
 I turn ideas into advanced, practical web applications. As a Software Engineer passionate about the JavaScript ecosystem, I dedicate my expertise to building fast, reliable, and scalable software—paying close attention to every detail to deliver an unforgettable user experience.
 ## Contact
+
 <div align="center">
-<p align="left">
+
   <a href="https://linkedin.com/in/osamaabumotlaq" target="_blank"><img width="28" height="28" alt="LinkedIn" src="https://github.com/user-attachments/assets/68faf92a-9161-4ebf-a690-bb8c02f5ced1" /></a>
   &nbsp;&nbsp;
   <a href="mailto:oabumotlaq@gmail.com" target="_blank"><img width="28" height="28" alt="Email" src="https://github.com/user-attachments/assets/a02fb7c6-da89-4e22-ba18-af6cafb41400" /></a>
-</p>
+  &nbsp;&nbsp;
+  <a href="https://osamaabumotlaq.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  &nbsp;
+  <a href="https://x.com/osamaabumotlaq" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
 
-  
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://osamaabumotlaq.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/osamaabumotlaq)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/abumotlaq)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/osamaabumotlaq)
+</div>
+
+
 
 <br />
 
-<sub>Blogs <a href="https://osamaabumotlaq.vercel.app/en/blog">Osama Abu Motlaq's Blog</a></sub>
+<sub>Blogs: <a href="https://osamaabumotlaq.vercel.app/en/blog">Osama Abu Motlaq's Blog</a></sub>
 
 </div>
 
