@@ -10,24 +10,10 @@ I turn ideas into advanced, practical web applications. As a Software Engineer p
   &nbsp;&nbsp;
   <br />
   <sub>Blogs: <a href="https://osamaabumotlaq.vercel.app/en/blog">Osama Abu Motlaq's Blog</a></sub>
-  
 
 </div>
-
-</div>
-
-### GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.shion.dev/api?username=abumotlaq&theme=transparent&hide_border=true&include_all_commits=false&count_private=false" height="180" />
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=abumotlaq&theme=transparent&hide_border=true&include_all_commits=false&count_private=false&layout=compact" height="180" />
 
 <br />
-
-<img src="https://streak-stats.demolab.com/?user=abumotlaq&theme=transparent&hide_border=true" />
-
-</div>
 
 ---
 
